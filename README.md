@@ -13,8 +13,8 @@ This repository serves as the entry point to the Earth Engine scripts and assets
 | Repository | Description |
 |------------|-------------|
 | [**bolivia-coverage**](https://github.com/mapbiomas/bolivia-coverage) | 🗺️ Land use and land cover classification scripts for Bolivia. Implements the official MapBiomas mapping methodology using Google Earth Engine. |
-| [**water-monitoring**](https://github.com/mapbiomas/bolivia-water) | 💧 Water monitoring toolkit – adapted for Bolivia to analyze surface water dynamics, floods, and permanent water bodies. |
-| [**MapBiomas Fire Bolivia**](https://github.com/mapbiomas/bolivia-fire) | 🔥 Fire mapping and monitoring scripts for Bolivia. Includes tools for analyzing fire scars, fire frequency, and historical fire tracking using Google Earth Engine. |
+| [**Water**](https://github.com/mapbiomas/bolivia-water) | 💧 Water monitoring toolkit – adapted for Bolivia to analyze surface water dynamics, floods, and permanent water bodies. |
+| [**Fire**](https://github.com/mapbiomas/bolivia-fire) | 🔥 Fire mapping and monitoring scripts for Bolivia. Includes tools for analyzing fire scars, fire frequency, and historical fire tracking using Google Earth Engine. |
 
 ---
 
