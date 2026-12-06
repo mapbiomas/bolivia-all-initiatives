@@ -30,8 +30,8 @@ Each repository contains its own detailed documentation. To run the scripts you 
 
 ## 📬 Contact
 
-For questions related to Bolivia‑specific implementations, please reach out to the MapBiomas Bolivia team.}
-Mail contact: mapbiomas.bolivia@gmail.com
+For questions related to Bolivia‑specific implementations, please reach out to the MapBiomas Bolivia team.
+mapbiomas.bolivia@gmail.com
 
 ---
 
